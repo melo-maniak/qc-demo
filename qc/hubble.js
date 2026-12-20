@@ -6,7 +6,7 @@ const H=new T.Group();const add=(g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.po
 const N=160,RA=1.05,RF=.9,TOP=4;// aft radius, forward radius, tube top; 160 sides = no visible facets
 add(new T.CylinderGeometry(RA,RA,2.4,N,1,true),satin,0,-1.2);add(new T.CylinderGeometry(RF,RA,.15,N,1,true),chrome,0,.075);
 add(new T.CylinderGeometry(RF,RF,TOP-.15,N,1,true),chrome,0,(TOP+.15)/2);add(new T.CylinderGeometry(RF-.02,RF-.02,TOP,N,1,true),inner,0,TOP/2);
-add(new T.SphereGeometry(RA,N,24,0,Math.PI*2,Math.PI*.62,Math.PI*.38),chrome,0,-2.4+RA*.37);// rounded aft bulkhead
+add(new T.SphereGeometry(RA,N,24,0,Math.PI*2,Math.PI*.62,Math.PI*.38),new T.MeshPhysicalMaterial({color:0x9fc8ff,metalness:0,roughness:.03,clearcoat:1,transparent:true,opacity:.45,side:T.DoubleSide}),0,-2.4+RA*.37);// rounded aft bulkhead
 const bolts=[];const ring=(R,y,t,b)=>{const o=add(new T.TorusGeometry(R,t,12,N),chrome,0,y);o.rotation.x=Math.PI/2;for(let i=0;i<b;i++){const a=i/b*Math.PI*2;bolts.push([(R+t)*Math.cos(a),y+t*1.8,(R+t)*Math.sin(a)])}};
 [.6,1.5,2.4,3.3].forEach(y=>ring(RF,y,.022,0));ring(RF+.01,TOP,.05,64);ring(RA,-2.4,.04,48);ring(RA,0,.04,48);ring(RA,-1.2,.02,0);
 // equipment bay doors: curved plates + handrails + corner bolts
@@ -14,8 +14,8 @@ for(let i=0;i<8;i++){const a=(i+.5)/8*Math.PI*2,w=.62;[-1.8,-.6].forEach(y=>{add
  const h=new T.Group();h.position.y=y+.3;h.rotation.y=-(a-.18);H.add(h);const rail=new T.Mesh(new T.TorusGeometry(RA+.07,.012,8,24,.36),dark);rail.rotation.x=Math.PI/2;h.add(rail);
  [-.44,.44].forEach(dy=>[-.27,.27].forEach(da=>bolts.push([(RA+.02)*Math.cos(a+da),y+dy,(RA+.02)*Math.sin(a+da)])))})}
 const bm=new T.InstancedMesh(new T.CylinderGeometry(.018,.018,.02,10).rotateX(Math.PI/2),dark,bolts.length),d=new T.Object3D();bolts.forEach(([x,y,z],i)=>{d.position.set(x,y,z);d.lookAt(x*2,y,z*2);d.updateMatrix();bm.setMatrixAt(i,d.matrix)});H.add(bm);
-// aperture door: the real Hubble has a hinged lid at the top, shown open
-const hinge=new T.Group();hinge.position.set(-RF,TOP+.03,0);hinge.rotation.z=1.75;H.add(hinge);const lid=new T.Mesh(new T.CylinderGeometry(RF,RF,.05,N),satin);lid.position.x=RF;hinge.add(lid);
+// aperture door closed; Earth is watched through the glass dome at the bottom (faces Earth)
+const hinge=new T.Group();hinge.position.set(-RF,TOP+.03,0);hinge.rotation.z=0;H.add(hinge);const lid=new T.Mesh(new T.CylinderGeometry(RF,RF,.05,N),satin);lid.position.x=RF;hinge.add(lid);
 const dishes=[];[-1,1].forEach(k=>{add(new T.CylinderGeometry(.03,.03,1,12),dark,0,-1.2,k*(RA+.5)).rotation.x=Math.PI/2;{const o=add(new T.SphereGeometry(.45,64,16,0,Math.PI*2,0,.7),satin,0,-1.2,k*(RA+1.2));o.userData.k=k;dishes.push(o)}});// antennas
 // solar cell texture: blue cells, fine lines, silver bus bars
 const cv=document.createElement('canvas');cv.width=512;cv.height=1024;const g=cv.getContext('2d');g.fillStyle='#b9c0cc';g.fillRect(0,0,512,1024);const C=6,R=14,cw=512/C,ch=1024/R;
