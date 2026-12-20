@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>QuantCube - demo</title>
+<meta name="description" content="Alternative data nowcasting: measure the economy in real time.">
+<meta property="og:title" content="QuantCube Technology"><meta property="og:description" content="Alternative data nowcasting: measure the economy in real time."><meta property="og:image" content="https://melo-maniak.github.io/qc-demo/qc/og.jpg"><meta property="og:url" content="https://melo-maniak.github.io/qc-demo/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;900&family=Inter:wght@300;400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
 <style>
@@ -30,6 +32,7 @@ canvas{position:fixed;inset:0}
 .logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.wg a,.logos a{display:block;pointer-events:auto;color:inherit;text-decoration:none}.logos img{width:100%;height:58px;object-fit:contain;background:#fff;border-radius:12px;padding:7px 10px;box-sizing:border-box;border:1px solid rgba(11,27,58,.07)}
 .cited{margin-top:20px;font-size:13px;color:#5c6068;line-height:1.6}
 .btn{display:inline-block;margin-top:26px;padding:14px 30px;border-radius:999px;background:var(--blue);color:#fff;letter-spacing:.2em;font-size:12px;font-weight:600;text-transform:uppercase;pointer-events:auto;text-decoration:none;box-shadow:0 10px 30px rgba(192,34,28,.35)}
+#lb{display:block;width:120px;height:2px;margin:22px auto 0;background:#c0221c;transform:scaleX(0);transform-origin:left;transition:transform .3s}#load svg{display:block;margin:auto}#fade{position:fixed;inset:0;background:#eef2f8;opacity:0;pointer-events:none;transition:opacity .2s;z-index:6}
 #load{position:fixed;inset:0;display:grid;place-items:center;font-size:11px;letter-spacing:.5em;color:#8a96aa;background:#eef2f8;transition:opacity 1.2s;z-index:5}
 #fps{display:none;position:fixed;right:10px;top:8px;font:11px monospace;color:var(--navy);opacity:.5}
 .note{position:fixed;left:10px;bottom:8px;font-size:10px;opacity:.45}
@@ -113,7 +116,7 @@ footer{max-width:1180px;margin:60px auto 0;padding:26px 0;border-top:1px solid #
 <div id="d3" class="ov side"><div class="kick">03 &mdash; Trusted by</div><h2>Institutions that get the answers first</h2>
 <div class="logos"><img src="qc/brand/nasa_jpl.png" alt="NASA JPL" title="NASA JPL"><img src="qc/brand/esa.png" alt="ESA" title="ESA"><img src="qc/brand/cnes.png" alt="CNES" title="CNES"><img src="qc/brand/onera.png" alt="ONERA" title="ONERA"><img src="qc/brand/msci.png" alt="MSCI" title="MSCI"><img src="qc/brand/citi.png" alt="Citi" title="Citi"><img src="qc/brand/bofa.png" alt="Bank of America" title="Bank of America"><img src="qc/brand/moodys.png" alt="Moody's" title="Moody's"><img src="qc/brand/bdf.png" alt="Banque de France" title="Banque de France"></div>
 <div class="cited">Data cited by the WSJ, CNBC, Bloomberg, Financial Times, Les Echos</div><a class="btn" href="#contact">Get a demo</a></div>
-<div id="fps"></div><div class="note">Demo &middot; illustrative figures</div><div id="load">LOADING</div>
+<div id="fps"></div><div class="note">Demo &middot; illustrative figures</div><div id="load"><div><svg width="64" height="64" viewBox="0 0 100 100"><path fill-rule="evenodd" fill="#c0221c" d="M6 6h58v58H6z M16 16v38h38V16z"/><path fill-rule="evenodd" fill="#141518" d="M36 36h58v58H36z M46 46v38h38V46z"/></svg><i id="lb"></i></div></div><div id="fade"></div>
 <div id="top"></div><div id="spacer"></div>
 <main id="site">
 <section id="solutions"><div class="tag">Solutions</div><h2>Who acts on our nowcasts</h2><p class="lead">Three levels of decision, one real-time view of the economy.</p><div class="tree"><div class="root">QuantCube nowcasts</div><div class="tier"><div class="tl1"><small>01 &middot; Policy</small><b>Set rates and rules</b></div><div class="tc"><div class="card"><b>Central banks</b><span>Inflation and activity week by week, not quarter by quarter.</span></div><div class="card"><b>Government entities</b><span>Bespoke projects: trade, agriculture, geopolitical risk.</span></div></div></div><div class="tier"><div class="tl1"><small>02 &middot; Portfolios</small><b>Move before the data is out</b></div><div class="tc"><div class="card"><b>Hedge funds</b><span>Trade growth and inflation surprises before official releases.</span></div><div class="card"><b>Asset managers</b><span>Tilt countries, sectors and commodities earlier.</span></div><div class="card"><b>Pension funds</b><span>Long-horizon macro regimes, risk-on / risk-off signals.</span></div><div class="card"><b>Banks &amp; insurers</b><span>Asset-level risk monitoring with the Asset Mapping database.</span></div></div></div><div class="tier"><div class="tl1"><small>03 &middot; Operations</small><b>Run the real economy</b></div><div class="tc"><div class="card"><b>Corporates</b><span>Bespoke projects: supply chains and assets mapped from space and news.</span></div><div class="card"><b>Commodity traders</b><span>Crop yields, water stress and shipping read from satellites.</span></div></div></div></div><a class="btn" href="#contact">Find your use case</a></section>
@@ -164,7 +167,8 @@ const sunL=new THREE.DirectionalLight(0xffffff,2.4);sunL.position.copy(SUN).mult
 const EK=innerWidth<1100||R.capabilities.maxTextureSize<8192?'4k':'8k', TL=new THREE.TextureLoader(), A=R.capabilities.getMaxAnisotropy();
 const tex=(f,srgb=true)=>new Promise(r=>TL.load('qc/tex/'+f,t=>{if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=A;r(t)},undefined,()=>r(null)));
 const img=f=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=f});
-const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.jpg'),tex(EK+'_earth_nightmap.jpg'),tex(EK+'_earth_clouds.jpg',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.png`))]);
+let ND=0;const LB=document.getElementById('lb');
+const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.webp'),tex(EK+'_earth_nightmap.webp'),tex('4k_earth_clouds.webp',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.webp`))].map(x=>x.then(v=>(LB.style.transform='scaleX('+(++ND/18)+')',v))));
 
 // log-depth chunks for custom shaders
 const LDv=s=>'#include <common>\n#include <logdepthbuf_pars_vertex>\n'+s.replace(/}\s*$/,'\n#include <logdepthbuf_vertex>\n}');
@@ -317,6 +321,7 @@ function camAt(p){let i=0;while(i<K.length-2&&p>K[i+1][0])i++;const a=K[i],b=K[i
 
 const tmpV=V(),portalMats=[],satMats=[];sat.traverse(m=>m.material&&[m.material].flat().forEach(x=>{x.userData.o=x.opacity;x.userData.t=x.transparent;satMats.push(x)}));[earth,halo,cardTube].forEach(o=>o.traverse(m=>m.material&&[m.material].flat().forEach(x=>{x.stencilRef=1;x.stencilFunc=THREE.EqualStencilFunc;portalMats.push(x)})));
 [dayT,nightT,cloudT,specT].forEach(t=>t&&R.initTexture(t));scene.traverse(m=>m.material&&[m.material].flat().forEach(x=>x.map&&R.initTexture(x.map)));R.compile(scene,cam); // upload everything now = no freeze mid-scroll
+if(EK==='8k')tex('8k_earth_clouds.webp',false).then(c=>{if(!c)return;R.initTexture(c);clouds.material.alphaMap=c;cloudT?.dispose()}); // 4k clouds at start, sharp 8k swapped in later (only seen once zoomed on Earth)
 // ---------- SCROLL + ONE CLOCK ----------
 let P=0,lenis;gsap.registerPlugin(ScrollTrigger);
 if(!reduce){lenis=new Lenis({lerp:.07});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
@@ -329,7 +334,7 @@ let p=forced??0,last=performance.now(),fr=0,ft=0,t=+(q.get('t')??0),sec=-1;
 if(q.has('tour')){const TL=[.03,.13,.17,.3,.47,.52,.9];let ti=0;p=TL[0];setInterval(()=>{p=TL[++ti%TL.length]},4000)} // test: step through key frames
 
 // menu: every link scrolls to its section (smooth with Lenis)
-document.querySelectorAll('a[href^="#"]').forEach(l=>l.addEventListener('click',e=>{const id=l.getAttribute('href').slice(1),el=id==='top'?0:$(id);if(el==null)return;e.preventDefault();navLock=performance.now()+1700;nav.classList.remove('hide');lenis?lenis.scrollTo(el,{duration:1.4}):(el?el.scrollIntoView({behavior:'smooth'}):scrollTo({top:0,behavior:'smooth'}))}));
+document.querySelectorAll('a[href^="#"]').forEach(l=>l.addEventListener('click',e=>{const id=l.getAttribute('href').slice(1),el=id==='top'?0:$(id);if(el==null)return;e.preventDefault();navLock=performance.now()+1700;nav.classList.remove('hide');const f=$('fade');f.style.opacity=1;setTimeout(()=>{lenis?lenis.scrollTo(el,{immediate:true,force:true}):(el?el.scrollIntoView():scrollTo(0,0));ScrollTrigger.update();p=P;f.style.opacity=0},200)}));
 // team cards from the official team page (photos + LinkedIn)
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}),reveal=s=>document.querySelectorAll(s).forEach(e=>{e.classList.add('rv');io.observe(e)}); // soft fade-up as sections arrive
 const GN={founders:'Founders',leadership:'Leadership',advisors:'Advisors',science:'Scientific committee'},pm=$('pm');let TEAM=[];
@@ -365,7 +370,7 @@ if(!reduce){gsap.fromTo('.tree',{'--dr':0},{'--dr':1,duration:2.4,ease:'power1.i
   const ex=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;'); // words are typed as you scroll, no layout shift (rest stays transparent)
   const ix=document.getElementById('indexes');document.querySelectorAll('#site h2,#site .lead,.feat h3,.feat p,.feat a.more').forEach(e=>{if(e.children.length||!(ix.compareDocumentPosition(e)&4))return; // typing starts at Products & indexes
 const t=e.textContent;let k=-1;e.innerHTML='<span class="ty">'+ex(t)+'</span>';
-   gsap.to({},{ease:'none',scrollTrigger:{trigger:e,start:'top 94%',end:'top 66%',scrub:.3},onUpdate(){const n=Math.max(k,Math.round(t.length*this.progress()));if(n===k)return; // never un-types on scroll up
+   gsap.to({},{ease:'none',scrollTrigger:{trigger:e,start:'top 94%',end:'top 80%',scrub:.3},onUpdate(){const n=Math.max(k,Math.round(t.length*this.progress()));if(n===k)return; // never un-types on scroll up
 k=n;e.innerHTML=ex(t.slice(0,n))+(n&&n<t.length?'<i class="cr"></i>':'')+'<span class="ty">'+ex(t.slice(n))+'</span>'}})})}
 document.querySelectorAll('[data-crop]').forEach(el=>{const[k,a,b,c,d]=el.dataset.crop.split(','),im=(k==='night'?nightT:dayT)?.image;if(!im)return;const W=im.width,H=im.height,cv2=document.createElement('canvas');cv2.width=960;cv2.height=600;const g=cv2.getContext('2d');
  g.drawImage(im,(+a+180)/360*W,(90-b)/180*H,(c-a)/360*W,(b-d)/180*H,0,0,960,600);g.strokeStyle='rgba(255,255,255,.13)';g.lineWidth=1;for(let x=0;x<960;x+=60){g.beginPath();g.moveTo(x,0);g.lineTo(x,600);g.stroke()}for(let y=0;y<600;y+=60){g.beginPath();g.moveTo(0,y);g.lineTo(960,y);g.stroke()}
