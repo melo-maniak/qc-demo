@@ -281,7 +281,7 @@ const POOL=[ // one section per 3 rows of 6 cards (full rings)
  [cLogo(B.citi),cLogo(B.bofa),cLogo(B.ca),
   ...[['Hedge funds','Trade growth and inflation surprises early.'],['Asset managers','Pick countries and sectors months earlier.'],['Insurers','Price flood, drought and climate risk.'],['Central banks','Inflation and growth week by week.'],['Commodity traders','Crops, ports and shipping from space.'],['Banks','Early risk signals on countries and sectors.']].map(([h,b])=>info(h,b,'Client type'))]];
 const cardTube=new THREE.Group();cardTube.position.copy(S);scene.add(cardTube);
-add(new THREE.CylinderGeometry(.437,.437,4.1,96,1,true),new THREE.MeshBasicMaterial({color:0x1b1d22,side:THREE.BackSide}),0,-1.9,0,0,0,0,cardTube); // shell: Earth only through the bottom hole
+add(new THREE.CylinderGeometry(.437,.437,4.1,96,1,true),new THREE.MeshBasicMaterial({color:0xeceef2,side:THREE.BackSide}),0,-1.9,0,0,0,0,cardTube); // shell: Earth only through the bottom hole
 add(new THREE.RingGeometry(.437,6,96),new THREE.MeshBasicMaterial({color:0xeceef2,side:THREE.DoubleSide}),0,.15,0,-Math.PI/2,0,0,cardTube); // white lid round the tube mouth: no Earth in the window corners
 const rows=[],rowGeo=new THREE.CylinderGeometry(.43,.43,.19,160,1,true),lineM=new THREE.MeshBasicMaterial({color:0xc0221c,toneMapped:false,transparent:true,opacity:0});
 const NR=[2,2,3,6,1],RW=POOL.flatMap((a,s)=>Array.from({length:NR[s]},(_,j)=>a.filter((_,i)=>i%NR[s]===j))),RD=.25; // no card shown twice; 14 thinner rows of 8
