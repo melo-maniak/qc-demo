@@ -1,0 +1,98 @@
+[
+ {
+  "name": "Thanh-Long Huynh",
+  "role": "Co-Founder & CEO",
+  "group": "founders",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1625674860055-U1WDSIQNT3KJFGT5SQRJ/ThanhLong+HUYNH+Photo_v2.jpg",
+  "linkedin": "https://www.linkedin.com/in/long007/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Ghizlaine Amrani",
+  "role": "Co-Founder & COO",
+  "group": "founders",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1625674541266-ZYJLFTKGUI4HZ9YD6ZN8/Ghizlaine+Amrani+Quantcube.png",
+  "linkedin": "https://www.linkedin.com/in/ghizlaine-amrani-779a3868/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Oussama Belmejdoub",
+  "role": "Director of Data and Analytics",
+  "group": "leadership",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630582738692-MHTC2Y4PDRPIZWKQCYOY/Oussame%2Bv2.jpg",
+  "linkedin": "https://www.linkedin.com/in/oussamabelmejdoub/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Laurent Ferrara",
+  "role": "Senior Economist",
+  "group": "leadership",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1627983925775-9D9T3BQ0EHI6YA1U3EXD/laurent.jpeg",
+  "linkedin": "https://www.linkedin.com/in/laurent-ferrara-963b1812/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Alice Froidevaux",
+  "role": "Director of Product Development",
+  "group": "leadership",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630582768249-N6BDIK7E96AO4WZISK3O/Alice%2Bv2.jpg",
+  "linkedin": "https://www.linkedin.com/in/alice-froidevaux-44086983/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Vincent Huynh",
+  "role": "Director of Data Infrastructure",
+  "group": "leadership",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/57f9ba57-ed45-4f39-a5ad-8d43753377f3/50+%281%29.jpg",
+  "linkedin": "https://www.linkedin.com/in/vincenthuynh/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Richard Campbell-Breeden",
+  "role": "Advisor (Julius Baer board, ex Goldman Sachs Asia Pacific)",
+  "group": "advisors",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630697065800-4FJ6FVD3V45MF93Z5WV7/Richard%2BM.%2BCampbell-Breeden.jpg",
+  "linkedin": null,
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Yra Harris",
+  "role": "Advisor (CME Group board)",
+  "group": "advisors",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630696166723-5UB3K84W06CI5NICIMFA/Yra%2BHarris.jpg",
+  "linkedin": "https://www.linkedin.com/in/yra-harris-396b8130/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Masami Johnstone",
+  "role": "Strategic Advisor (BlissFintech)",
+  "group": "advisors",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/a1648880-142c-4c3e-949b-4e94aafd2ca0/Image-profile+picture.jpg",
+  "linkedin": "https://www.linkedin.com/in/masami-johnstone-93bb041/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Eddie Ler",
+  "role": "Advisor (Partner, Vantage Venture)",
+  "group": "advisors",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1627984193091-2HK4TIW7D2F576Q5HYU3/Eddie.jpeg",
+  "linkedin": "https://www.linkedin.com/in/eddieler/",
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Patrice Poncet",
+  "role": "Scientific Committee (ESSEC)",
+  "group": "science",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630698021296-2PFR8RIUCD1T7F2DYZWL/Patricd%2BPoncet.jpg",
+  "linkedin": null,
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ },
+ {
+  "name": "Cuong Le Van",
+  "role": "Scientific Committee (PSE)",
+  "group": "science",
+  "photo": "https://images.squarespace-cdn.com/content/v1/60da009362e657151d140c70/1630698603577-X39EYE8OTO8EREP6JODT/cuong%2Ble%2Bvan.jpg",
+  "linkedin": null,
+  "source": "https://www.quant-cube.com/our-team (2026-12-19)"
+ }
+]

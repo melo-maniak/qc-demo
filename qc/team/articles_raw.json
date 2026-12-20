@@ -1,0 +1,962 @@
+{
+"insights-contents": [
+{
+"t": "Reading the Riksbank: A New Nowcast for Swedish Inflation",
+"d": "2026-11-10",
+"u": "/insights-contents/reading-the-riksbank-a-new-nowcast-for-swedish-inflation",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Inflation Nowcasting",
+"Alternative Data",
+"Foreign Exchange",
+"Swedish Inflation"
+]
+},
+{
+"t": "From Systematic Signals to Discretionary Decisions: Adapting Risk-On/Risk-Off for Portfolio Allocation",
+"d": "2026-10-21",
+"u": "/insights-contents/from-systematic-signals-to-discretionary-decisions-adapting-risk-on/risk-off-for-portfolio-allocation",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Risk-On / Risk-Off",
+"Asset Allocation",
+"Discretionary Investing",
+"Macroeconomic Intelligence"
+]
+},
+{
+"t": "Hormuz in the Dark: What Maritime Data Reveals About Gulf Oil Flows",
+"d": "2026-09-16",
+"u": "/insights-contents/hormuz-in-the-dark-what-maritime-data-reveals-about-gulf-oil-flows",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Alternative Data",
+"Maritime Data",
+"Oil Markets",
+"Geopolitical Risk"
+]
+},
+{
+"t": "Beyond Weather Forecasts: Real-Time Agricultural Intelligence from Satellite Data",
+"d": "2026-08-11",
+"u": "/insights-contents/beyond-weather-forecasts-real-time-agricultural-intelligence-from-satellite-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Commodity Intelligence",
+"Agricultural Nowcasting",
+"food security",
+"Climate change"
+]
+},
+{
+"t": "Reading the Swiss National Bank: A New Nowcast for Swiss Inflation",
+"d": "2026-07-23",
+"u": "/insights-contents/reading-the-swiss-national-bank-a-new-nowcast-for-swiss-inflation",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Inflation Nowcasting",
+"Alternative Data",
+"Foreign Exchange",
+"Swiss Inflation"
+]
+},
+{
+"t": "Searching Before Spending: Online Demand as a Leading Indicator of Consumption&nbsp;",
+"d": "2026-06-24",
+"u": "/insights-contents/searching-before-spending-online-demand-as-a-leading-indicator-of-consumption",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Online Demand",
+"consumption",
+"Internet Search Data",
+"Consumer & Retail Demand"
+]
+},
+{
+"t": "A New Inflation Wave: Nowcasting and Systematic Strategies as a Macro Edge&nbsp;",
+"d": "2026-05-21",
+"u": "/insights-contents/a-new-inflation-wave-nowcasting-and-systematic-strategies-as-a-macro-edge",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Global inflation outlook",
+"Alternative Data",
+"Systematic Strategies",
+"Inflation Nowcasting",
+"Energy Inflation"
+]
+},
+{
+"t": "A New Lens on Activity: Urban Congestion as a High-Frequency Macro Indicator",
+"d": "2026-04-30",
+"u": "/insights-contents/a-new-lens-on-activity-urban-congestion-as-a-high-frequency-macro-indicator",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Macroeconomic Intelligence",
+"Urban Congestion",
+"Geopolitical Risk",
+"Economic Activity"
+]
+},
+{
+"t": "Maritime Intelligence: Turning Vessel Data into Macro Insight – The Hormuz Shock",
+"d": "2026-03-23",
+"u": "/insights-contents/maritime-intelligence-turning-vessel-data-into-macro-insight-the-hormuz-shock",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Maritime Data",
+"Energy Markets",
+"Global Trade",
+"Trade Nowcasting",
+"Strait of Hormuz"
+]
+},
+{
+"t": "Beyond the Quadrant: A Risk-On/Risk-Off Framework for a Fragmented World&nbsp;",
+"d": "2026-02-19",
+"u": "/insights-contents/beyond-the-quadrant-a-risk-on/risk-off-framework-for-a-fragmented-world",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Macro Regime",
+"Risk-On / Risk-Off",
+"Geopolitical Risk",
+"Macroeconomic Intelligence",
+"Asset Allocation"
+]
+},
+{
+"t": "From Noise to Narrative: Turning Themes into Actionable Investment Signals with Dynamic Topic Modeling&nbsp;",
+"d": "2026-01-26",
+"u": "/insights-contents/from-noise-to-narrative-turning-themes-into-actionable-investment-signals-with-dynamic-topic-modeling",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Thematic Investing",
+"Dynamic Topic Modeling"
+]
+},
+{
+"t": "Reading Germany’s Industrial Pulse from Space&nbsp;",
+"d": "2025-12-18",
+"u": "/insights-contents/reading-germanys-industrial-pulse-from-space",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"German Economy",
+"German Auto Sector",
+"Industrial Activity",
+"Satellite Imagery"
+]
+},
+{
+"t": "Beyond Payrolls: The Real-Time Foot Traffic Read on Labor Softness&nbsp;",
+"d": "2025-11-24",
+"u": "/insights-contents/beyond-payrolls-the-real-time-foot-traffic-read-on-labor-softness",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Economy",
+"US Inflation",
+"US Shutdown",
+"US employment",
+"Foot Traffic Data",
+"US labour market"
+]
+},
+{
+"t": "Seeing Through the US Shutdown: Real-Time Insights from Alternative Data",
+"d": "2025-10-16",
+"u": "/insights-contents/seeing-through-the-us-shutdown-real-time-insights-from-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Economy",
+"US Tariffs",
+"Macroeconomic Intelligence",
+"US Inflation",
+"US Shutdown"
+]
+},
+{
+"t": "Japan’s Puzzle - The Interplay of Shifting Forces&nbsp;",
+"d": "2025-09-18",
+"u": "/insights-contents/japans-puzzle-the-interplay-of-shifting-forces",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Japan Inflation",
+"Japan Economy",
+"Japan Tourism",
+"Japan Manufacturing"
+]
+},
+{
+"t": "Mispricing Stagflation: What Markets Got Wrong About Trump 2.0",
+"d": "2025-08-25",
+"u": "/insights-contents/mispricing-stagflation-what-markets-got-wrong-about-trump",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Economy",
+"US Tariffs",
+"Macroeconomic Intelligence",
+"US Inflation"
+]
+},
+{
+"t": "Gears of Growth under Made in China 2025: Snapshotting China’s Auto Sector",
+"d": "2025-07-18",
+"u": "/insights-contents/gears-of-growth-under-made-in-china-2025",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China economic growth",
+"China auto sector",
+"Made in China 2025"
+]
+},
+{
+"t": "Tariffs in Transit: The Delayed Shockwave Begins to Hit US Trade&nbsp;",
+"d": "2025-06-18",
+"u": "/insights-contents/tariffs-in-transit-the-delayed-shockwave-begins-to-hit-us-trade",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Economy",
+"US Tariffs",
+"Macroeconomic Intelligence",
+"International Trade",
+"China Trade",
+"Europe Trade"
+]
+},
+{
+"t": "Nowcasting the new regime: Is US Exceptionalism over?",
+"d": "2025-05-07",
+"u": "/insights-contents/nowcasting-the-new-regime-is-us-exceptionalism-over",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Economy",
+"US Tariffs",
+"Macroeconomic Intelligence",
+"International Trade",
+"US CPI",
+"US manufacturing activity"
+]
+},
+{
+"t": "Strategic Development Fund and QuantCube Technology Launch Joint Venture to Drive AI-Powered Real-Time Data Analytics in the UAE &nbsp;",
+"d": "2025-04-10",
+"u": "/insights-contents/strategic-development-fund-and-quantcube-technology-launch-joint-venture-to-drive-ai-powered-real-time-data-analytics-in-the-uae",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Joint Venture",
+"Middle East",
+"UAE",
+"AI",
+"Macroeconomic Intelligence",
+"Data Analytics"
+]
+},
+{
+"t": "QuantCube Technology Launches Hydric Stress Indicator",
+"d": "2025-02-13",
+"u": "/insights-contents/quantcube-technology-launches-hydric-stress-indicator",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Climate change",
+"Drought",
+"Hydric Stress",
+"Commodities",
+"Commodity Intelligence"
+]
+},
+{
+"t": "QuantCube and CNES announce completion of flood risk digital twin prototype",
+"d": "2024-12-10",
+"u": "/insights-contents/quantcube-and-cnes-announce-completion-of-flood-risk-digital-twin-prototype",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Climate change",
+"Flood risk",
+"Climate risk"
+]
+},
+{
+"t": "China’s economic struggles deepen, piling pressure on Beijing to act",
+"d": "2024-10-31",
+"u": "/insights-contents/chinas-economic-struggles-deepen-piling-pressure-on-beijing-to-act",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China economic growth",
+"China macro nowcast",
+"China industrial activity",
+"China labour market",
+"China manufacturing nowcast"
+]
+},
+{
+"t": "QuantCube Technology launches Asset Mapping database for risk monitoring and ESG compliance",
+"d": "2024-09-24",
+"u": "/insights-contents/quantcube-technology-launches-asset-mapping-database-for-risk-monitoring-and-esg-compliance",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"EBA ESG Pillar 3 Risk Disclosures",
+"Physical Asset Risk",
+"ESG Reporting",
+"ESG Risk",
+"Risk Monitoring",
+"Risk Management"
+]
+},
+{
+"t": "Navigating the shifting landscape of the global oil market",
+"d": "2024-08-01",
+"u": "/insights-contents/navigating-the-shifting-landscape-of-the-global-oil-market",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Commodities",
+"Crude oil",
+"India macro outlook",
+"Russian crude oil export"
+]
+},
+{
+"t": "Wheat outlook for 2024 – exploring the impact of climate events",
+"d": "2024-06-20",
+"u": "/insights-contents/wheat-outlook-for-2024-exploring-the-impact-of-climate-events",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Commodities",
+"wheat",
+"Climate change",
+"US winter wheat",
+"France wheat production"
+]
+},
+{
+"t": "Decoding China's economic growth: trends and challenges ahead",
+"d": "2024-04-30",
+"u": "/insights-contents/decoding-chinas-economic-growth-trends-and-challenges-ahead",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"china",
+"consumption",
+"manufacturing",
+"export"
+]
+},
+{
+"t": "Enhancing risk management – hedging volatility with alternative data",
+"d": "2024-03-12",
+"u": "/insights-contents/enhancing-risk-management-hedging-volatility-with-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"risk management",
+"volatility hedging",
+"VIX"
+]
+},
+{
+"t": "QuantCube releases Agricultural Yield Forecasts covering key soft commodities",
+"d": "2024-03-06",
+"u": "/insights-contents/quantcube-releases-agricultural-yield-forecasts-covering-key-soft-commodities",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"commodities",
+"agricultural yields",
+"soybean",
+"corn",
+"wheat",
+"rice",
+"food security"
+]
+},
+{
+"t": "Global economic turbulence: navigating inflation and financial market dynamics",
+"d": "2024-02-07",
+"u": "/insights-contents/global-economic-turbulence-navigating-inflation-and-financial-market-dynamics",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Global inflation outlook",
+"Global economic outlook",
+"Global CPI"
+]
+},
+{
+"t": "QuantCube launches CPI indicators for the UK, Eurozone and Tokyo&nbsp;",
+"d": "2024-01-16",
+"u": "/insights-contents/quantcube-launches-cpi-indicators-for-the-uk-eurozone-and-tokyo",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"UK Inflation",
+"Japan Inflation",
+"Tokyo Inflation",
+"Eurozone Inflation"
+]
+},
+{
+"t": "Seasonal Trend And Holiday Decomposition with Loess (STAHL): A Real-Time Approach to Analyzing High-Frequency Alternative Data",
+"d": "2024-01-05",
+"u": "/insights-contents/seasonal-trend-and-holiday-decomposition-with-loess-stahl-a-real-time-approach-to-analyzing-high-frequency-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Quantitative Research",
+"Financial Engineering",
+"Alternative Data"
+]
+},
+{
+"t": "Key macroeconomic developments in 2023 – and outlook for 2024",
+"d": "2023-12-21",
+"u": "/insights-contents/key-macroeconomic-developments-in-2023-and-outlook-for-2024",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Inflation",
+"US Consumer Spending",
+"China economic growth",
+"China industrial activity",
+"US Macro Outlook",
+"China Macro Outlook"
+]
+},
+{
+"t": "Is China on its way to a beautiful de-leveraging?",
+"d": "2023-11-06",
+"u": "/insights-contents/is-china-on-its-way-to-a-beautiful-deleveraging",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China economic growth",
+"China industrial activity",
+"China macro nowcast",
+"China labour market",
+"China manufacturing nowcast"
+]
+},
+{
+"t": "How to protect capital at risk with QuantCube’s real-time macroeconomic indicators",
+"d": "2023-09-12",
+"u": "/insights-contents/how-to-protect-capital-at-risk-with-quantcube-real-time-macroeconomic-indicators",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"macroeconomic regime",
+"market risk",
+"Risk on/Risk off",
+"Investment Risk"
+]
+},
+{
+"t": "MSCI Regime Allocator Index powered by QuantCube",
+"d": "2023-09-12",
+"u": "/insights-contents/msci-regime-allocator-index-powered-by-quantcube",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"macroeconomic regime",
+"asset allocation",
+"portfolio management",
+"MSCI Economic Regime Allocator Index"
+]
+},
+{
+"t": "QuantCube Technology’s real-time economic data supports launch of MSCI Economic Regime Allocator Index",
+"d": "2023-07-11",
+"u": "/insights-contents/quantcube-technology-real-time-economic-data-supports-launch-of-msci-economic-regime-allocator-index",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"MSCI Economic Regime Allocator Index"
+]
+},
+{
+"t": "QuantCube Commodity Intelligence: Navigating uncertainties in the wheat market",
+"d": "2023-06-30",
+"u": "/insights-contents/quantcube-commodity-intelligence-navigating-uncertainties-in-the-wheat-market",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Commodities",
+"Commodity Intelligence",
+"Wheat Market",
+"Climate change"
+]
+},
+{
+"t": "Fed watchers  -  more rate hikes or a pause&nbsp;for now ?",
+"d": "2023-05-31",
+"u": "/insights-contents/fed-watchers-more-rate-hikes-or-a-pause",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US economic growth",
+"US CPI",
+"US Inflation"
+]
+},
+{
+"t": "Is a leveraged economy the weakest link for US growth?",
+"d": "2023-05-04",
+"u": "/insights-contents/is-a-leveraged-economy-the-weakest-link-for-us-growth",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US economic growth",
+"US manufacturing activity"
+]
+},
+{
+"t": "China's economic revival - betting on internal demand",
+"d": "2023-04-05",
+"u": "/insights-contents/china-economic-revival-betting-on-internal-demand",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China economic growth",
+"Global economy"
+]
+},
+{
+"t": "QuantCube launches Core CPI indicator for US market",
+"d": "2023-03-28",
+"u": "/insights-contents/quanquantcube-launches-core-cpi-indicator-for-us-market",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US economic growth",
+"US Core CPI",
+"US Inflation"
+]
+},
+{
+"t": "QuantCube launches Industrial Production Indicator ",
+"d": "2023-03-13",
+"u": "/insights-contents/quantcube-launches-industrial-production-indicator",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US industrial production",
+"US economic growth"
+]
+},
+{
+"t": "US Macro Outlook - insights from alternative data &nbsp;",
+"d": "2023-02-28",
+"u": "/insights-contents/us-macro-outlook",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US CPI",
+"US Inflation",
+"US labour market",
+"US monetary policy",
+"US Macro Outlook"
+]
+},
+{
+"t": "Insights into China’s reopening based on alternative data",
+"d": "2023-01-31",
+"u": "/insights-contents/insights-into-chinas-reopening-based-on-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China",
+"Commodities",
+"Imports",
+"China economic growth"
+]
+},
+{
+"t": "QuantCube launches CPI indicators for Brazil and China",
+"d": "2023-01-23",
+"u": "/insights-contents/quantcube-launches-cpi-indicators-for-brazil-and-china",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Emerging Markets CPI",
+"Brazil CPI",
+"China CPI"
+]
+},
+{
+"t": "QuantCube Technology raises Series B funding to support growth in economic nowcasting, harnessing AI and big data analytics",
+"d": "2022-12-20",
+"u": "/insights-contents/quantcube-technology-raises-series-b-funding",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Series B funding",
+"global expansion"
+]
+},
+{
+"t": "Economic outlook for China – real-time observations based on alternative data",
+"d": "2022-12-01",
+"u": "/insights-contents/economic-outlook-for-china-real-time-observations-based-on-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China",
+"China GDP",
+"China economic growth",
+"China industrial activity"
+]
+},
+{
+"t": "US EMPLOYMENT – Weakness in technology and financial sectors",
+"d": "2022-11-21",
+"u": "/insights-contents/us-employment-weakness-in-technology-and-financial-sectors",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US employment",
+"US labour market",
+"Technology sector",
+"Financial sector",
+"Microsoft",
+"Lumen",
+"Applied Materials",
+"Citigroup",
+"American Express",
+"JPMorgan Chase",
+"US job openings",
+"US monetary policy"
+]
+},
+{
+"t": "US MIDTERMS – A DIVIDED GOVERNMENT AHEAD?",
+"d": "2022-10-28",
+"u": "/insights-contents/us-midterms-a-divided-government-ahead",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US election",
+"midterms",
+"NLP",
+"sentiment analysis",
+"social media analysis"
+]
+},
+{
+"t": "Crude Oil Sentiment – QuantCube’s indicator predicts OPEC+ deep oil production cuts",
+"d": "2022-10-07",
+"u": "/insights-contents/crude-oil-sentiment",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Energy crisis",
+"Crude oil",
+"sentiment analysis",
+"OPEC"
+]
+},
+{
+"t": "Introducing CPI nowcast indicators for Emerging Market countries – China and Brazil",
+"d": "2022-09-28",
+"u": "/insights-contents/emerging-markets-cpi-china-brazil",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Emerging Markets",
+"Emerging Markets inflation",
+"Emerging Markets CPI",
+"China",
+"Brazil"
+]
+},
+{
+"t": "QuantCube introduces Liquefied Natural Gas Commodity Trade Indicator",
+"d": "2022-08-03",
+"u": "/insights-contents/lng-commodity-trade-indicator",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"LNG",
+"Commodity"
+]
+},
+{
+"t": "Insights from alternative data: is inflationary pressure easing in the US?",
+"d": "2022-07-29",
+"u": "/insights-contents/is-inflationary-pressure-easing-in-the-us",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Inflation",
+"US CPI"
+]
+},
+{
+"t": "Russian oil exports - are sanctions finally starting to bite?",
+"d": "2022-07-12",
+"u": "/insights-contents/russian-oil-exports",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Russian crude oil export",
+"oil price",
+"Energy crisis",
+"Cost of Living"
+]
+},
+{
+"t": "US Inflation – a light at the end of the tunnel?",
+"d": "2022-07-12",
+"u": "/insights-contents/us-inflation-a-light-at-the-end-of-the-tunnel",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"US Inflation",
+"US CPI",
+"Cost of Living"
+]
+},
+{
+"t": "Insight from alternative data: car fuel duty cut in Germany - Does it work?",
+"d": "2022-07-01",
+"u": "/insights-contents/car-fuel-duty-cut-in-germany",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"German Inflation",
+"Cost of Living",
+"Car fuel duty"
+]
+},
+{
+"t": "Industrial activity in Shanghai - QuantCube’s alternative data suggest it is struggling to rebound",
+"d": "2022-06-17",
+"u": "/insights-contents/industrial-activity-in-shanghai",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China",
+"China economic growth",
+"China industrial activity",
+"COVID",
+"Pandemic"
+]
+},
+{
+"t": "India (Rajasthan) - Heatwaves and rainfall deficiency in the pre-monsoon season threaten agricultural yields",
+"d": "2022-06-17",
+"u": "/insights-contents/india-rajasthan-heatwaves-and-rainfall-deficiency",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Heatwaves",
+"Drought",
+"Climate change",
+"India agricultural yields"
+]
+},
+{
+"t": "Insight from real-time alternative data: French inflation hits new record in May",
+"d": "2022-06-02",
+"u": "/insights-contents/french-inflation-hits-new-record-in-may",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"French inflation",
+"Cost of Living",
+"Energy crisis"
+]
+},
+{
+"t": "Crisis averted? Latest data suggests that port congestion in Shanghai is normalizing",
+"d": "2022-05-06",
+"u": "/insights-contents/port-congestion-in-shanghai",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"China industrial activity",
+"China economic growth",
+"Supply chain issue",
+"Port congestion"
+]
+},
+{
+"t": "QuantCube launches Port Congestion Indicators, showing levels of congestion in key ports of Shanghai, Los Angeles/Long Beach and Rotterdam",
+"d": "2022-04-20",
+"u": "/insights-contents/port-congestion-indicator",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Port congestion",
+"Supply chain issue",
+"Global supply chain"
+]
+},
+{
+"t": "Russian coal exports – is Europe still heavily dependent on Russian energy imports?",
+"d": "2022-04-19",
+"u": "/insights-contents/russian-coal-exports",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Russian coal export",
+"Energy crisis"
+]
+},
+{
+"t": "German Inflation – what is the impact of Russia-Ukraine conflict in real-time?",
+"d": "2022-04-08",
+"u": "/insights-contents/german-inflation",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"German Inflation",
+"Crude oil",
+"German CPI"
+]
+},
+{
+"t": "Observing the Russia-Ukraine conflict through the lens of alternative data",
+"d": "2022-04-06",
+"u": "/insights-contents/observing-the-russia-ukraine-conflict-through-the-lens-of-alternative-data",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Russia/Ukraine conflict",
+"Political conflict",
+"US oil pump",
+"Crude oil",
+"Energy crisis",
+"NLP",
+"Natural Language Processing"
+]
+},
+{
+"t": "French presidential election trends",
+"d": "2022-04-06",
+"u": "/insights-contents/french-presidential-election-trends",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"French presidential election",
+"Macron",
+"Sentiment data",
+"COVID"
+]
+},
+{
+"t": "How is Omicron impacting the global economy? ",
+"d": "2022-02-14",
+"u": "/insights-contents/consumption-and-inflation-outlook-9wcef",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Omicron",
+"COVID",
+"Pandemic",
+"Global economy"
+]
+},
+{
+"t": "Identifying Risk-On/Risk-Off modes in real time",
+"d": "2022-02-14",
+"u": "/insights-contents/consumption-and-inflation-outlook-9wcef-z64x5",
+"src": null,
+"x": "",
+"cat": [],
+"tags": [
+"Risk on/Risk off",
+"Economic regime",
+"Investment Risk"
+]
+}
+],
+"in-the-media": []
+}
