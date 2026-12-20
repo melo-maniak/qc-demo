@@ -68,7 +68,7 @@ footer{max-width:1180px;margin:60px auto 0;padding:26px 0;border-top:1px solid #
 .tl1 small{color:#c0221c;font-weight:600;letter-spacing:.15em;font-size:11px;text-transform:uppercase}.tl1 b{display:block;font-family:Unbounded,sans-serif;font-weight:500;font-size:24px;line-height:1.2;margin-top:8px}
 .tc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin:70px 0}.feat:nth-of-type(even) .pic{order:2}
-.pic{position:relative;aspect-ratio:16/10;border-radius:26px;background:#0b0d12 center/cover;overflow:hidden;box-shadow:0 30px 70px rgba(11,27,58,.2)}
+.pic{position:relative;aspect-ratio:16/10;border-radius:26px;background:#fff center/cover;overflow:hidden;box-shadow:0 30px 70px rgba(11,27,58,.2)}
 .pic span{position:absolute;left:16px;bottom:14px;color:#fff;font-size:11px;letter-spacing:.18em;text-transform:uppercase;background:rgba(10,12,16,.45);padding:7px 13px;border-radius:999px;backdrop-filter:blur(6px)}
 #site .txt h3{font-size:clamp(28px,2.8vw,44px);margin:.25em 0 .4em;line-height:1.1}.txt p{font-size:18px;color:#555a62;line-height:1.6;margin:0 0 18px}
 .more{display:inline-block;margin-right:22px;color:#c0221c;font-weight:600;text-decoration:none;border-bottom:1px solid rgba(192,34,28,.3);padding-bottom:2px}
@@ -85,7 +85,7 @@ footer{max-width:1180px;margin:60px auto 0;padding:26px 0;border-top:1px solid #
 .lg{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;color:#3a3e45;font-weight:600}.lg i{display:inline-block;width:13px;height:13px;border-radius:50%;border:2.5px solid #c0221c;box-sizing:border-box;margin-right:8px;vertical-align:-1px}.lg i.m{border-color:#141518}
 .tp,.yrs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tp button,.yrs button{font:600 12px Inter,sans-serif;padding:6px 13px;border-radius:999px;border:1px solid rgba(20,21,24,.15);background:#fff;cursor:pointer;color:#141518}.tp button.on{background:#141518;color:#fff}.yrs button.on{background:#c0221c;border-color:#c0221c;color:#fff}
 .dt.off{opacity:.1;pointer-events:none}.rd em{font-style:normal;color:#c0221c}.tc .card{transition:box-shadow .3s}
-.pic .veil{position:absolute;inset:0;background:#0b0d12;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px;clip-path:inset(calc(var(--r,1)*100%) 0 0 0)}.pic .scan{position:absolute;left:0;right:0;top:calc(var(--r,1)*100% - 2px);height:3px;background:var(--c);box-shadow:0 0 22px 5px var(--c);opacity:var(--so,0)}.ty{color:transparent!important}.pic.sl .veil{clip-path:inset(0 0 0 calc(var(--r,1)*100%))}.pic.sr .veil{clip-path:inset(0 calc(var(--r,1)*100%) 0 0)}.pic.sl .scan,.pic.sr .scan{top:0;bottom:0;height:auto;width:3px;left:calc(var(--r,1)*100% - 2px);right:auto}.pic.sr .scan{left:calc((1 - var(--r,1))*100% - 1px)}.cr{display:inline-block;width:.09em;height:1em;margin-right:-.09em;background:#c0221c;vertical-align:-.14em}
+.pic .veil{position:absolute;inset:0;background:#fff;background-image:linear-gradient(rgba(11,27,58,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(11,27,58,.06) 1px,transparent 1px);background-size:48px 48px;clip-path:inset(calc(var(--r,1)*100%) 0 0 0)}.pic .scan{position:absolute;left:0;right:0;top:calc(var(--r,1)*100% - 2px);height:3px;background:var(--c);box-shadow:0 0 22px 5px var(--c);opacity:var(--so,0)}.ty{color:transparent!important}.pic.sl .veil{clip-path:inset(0 0 0 calc(var(--r,1)*100%))}.pic.sr .veil{clip-path:inset(0 calc(var(--r,1)*100%) 0 0)}.pic.sl .scan,.pic.sr .scan{top:0;bottom:0;height:auto;width:3px;left:calc(var(--r,1)*100% - 2px);right:auto}.pic.sr .scan{left:calc((1 - var(--r,1))*100% - 1px)}.cr{display:inline-block;width:.09em;height:1em;margin-right:-.09em;background:#c0221c;vertical-align:-.14em}
 @media(max-width:800px){.lg,.tp,.yrs{display:none}}
 .rd small{color:#9aa0a8;font-size:11px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5}.rd b{font-size:17px;line-height:1.35}.rd span{color:#c0221c;font-weight:600;font-size:13px;white-space:nowrap}
 #team{display:flex;flex-direction:column;align-items:center}.tg{position:relative;display:flex;flex-direction:column;align-items:center;padding-top:46px}.tg:first-child{padding-top:0}.tg+.tg:before{content:'';position:absolute;top:6px;height:30px;width:2px;background:linear-gradient(#c0221c,rgba(192,34,28,.15))}
@@ -150,6 +150,7 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 const LOGO=`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 100 100"><path fill-rule="evenodd" fill="#c0221c" d="M6 6h58v58H6z M16 16v38h38V16z"/><path fill-rule="evenodd" fill="#141518" d="M36 36h58v58H36z M46 46v38h38V46z"/></svg>`;
 document.querySelectorAll('.logo').forEach(e=>e.innerHTML=LOGO);
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), q=new URLSearchParams(location.search), forced=q.has('p')?+q.get('p'):null; // ?p=0.5 = screenshot tests
+history.scrollRestoration='manual';scrollTo(0,0); // refresh always starts at the top: the intro + 3D tunnel assume it
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 await Promise.all(['800 40px Unbounded','500 40px Unbounded','300 20px Inter','400 20px Inter','600 20px Inter'].map(f=>document.fonts.load(f).catch(()=>0)));
 const R=new THREE.WebGLRenderer({antialias:true,alpha:true,logarithmicDepthBuffer:true,stencil:true,powerPreference:'high-performance'});
@@ -168,7 +169,7 @@ const EK=innerWidth<1100||R.capabilities.maxTextureSize<8192?'4k':'8k', TL=new T
 const tex=(f,srgb=true)=>new Promise(r=>TL.load('qc/tex/'+f,t=>{if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=A;r(t)},undefined,()=>r(null)));
 const img=f=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=f});
 let ND=0;const LQ={t:0},LP=['k1','k2','r1','r2','r3','r4'].map(k=>document.getElementById(k)),LN=[96,96,78,78,18,18],lDraw=()=>{const u=LQ.t*151;LP[0].parentNode.style.opacity=u>0?1:0;LP.forEach((e,i)=>{const d=Math.min(LN[i],i<2?u:u-73);e.style.strokeDasharray=d>0?d+' 999':'0 999';e.style.opacity=d>0?1:0})}; // black: 2 arms from bottom-right; red starts where black reaches it (73 units in), both ways
-const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.webp'),tex(EK+'_earth_nightmap.webp'),tex('4k_earth_clouds.webp',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.webp`))].map(x=>x.then(v=>(gsap.to(LQ,{t:++ND/18,duration:.5,overwrite:true,onUpdate:lDraw}),v))));
+const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.webp'),tex(EK+'_earth_nightmap.webp'),tex('4k_earth_clouds.webp',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.webp`))].map(x=>x.then(v=>(gsap.to(LQ,{t:++ND/18,duration:ND<17?.5:Math.max(.5,(1200-performance.now())/1000),overwrite:true,onUpdate:lDraw}),v))));
 
 // log-depth chunks for custom shaders
 const LDv=s=>'#include <common>\n#include <logdepthbuf_pars_vertex>\n'+s.replace(/}\s*$/,'\n#include <logdepthbuf_vertex>\n}');
@@ -322,7 +323,7 @@ const tmpV=V(),portalMats=[],satMats=[];sat.traverse(m=>m.material&&[m.material]
 [dayT,nightT,cloudT,specT].forEach(t=>t&&R.initTexture(t));scene.traverse(m=>m.material&&[m.material].flat().forEach(x=>x.map&&R.initTexture(x.map)));R.compile(scene,cam); // upload everything now = no freeze mid-scroll
 if(EK==='8k')tex('8k_earth_clouds.webp',false).then(c=>{if(!c)return;R.initTexture(c);clouds.material.alphaMap=c;cloudT?.dispose()}); // 4k clouds at start, sharp 8k swapped in later (only seen once zoomed on Earth)
 // ---------- SCROLL + ONE CLOCK ----------
-let P=0,lenis;gsap.registerPlugin(ScrollTrigger);
+let P=0,lenis;gsap.registerPlugin(ScrollTrigger);ScrollTrigger.clearScrollMemory('manual');scrollTo(0,0); // ScrollTrigger would set scroll memory back to auto
 if(!reduce){lenis=new Lenis({lerp:.07});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 ScrollTrigger.create({trigger:'#spacer',start:'top top',end:'bottom bottom',onUpdate:s=>P=s.progress});
 const $=id=>document.getElementById(id), ov=(id,o)=>{const el=$(id);el.style.opacity=o;el.style.visibility=o>.002?'visible':'hidden';el.style.transform=(el.classList.contains('side')?'translateY(-50%) ':'')+`translateY(${(1-o)*18}px)`};
@@ -385,7 +386,7 @@ else requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{ // 2 f
   gsap.to(ld,{backgroundColor:'rgba(238,242,248,0)',duration:.5,ease:'power1.in'});
   gsap.timeline({delay:.5,onComplete:()=>ld.remove()}).set(I,{o:1}).to(ld.querySelector('svg'),{opacity:0,duration:.2})
    .to(I,{f:1,duration:1.5,ease:'power2.inOut'},'<').to(I,{w:1,duration:.7,ease:'power2.out'},'-=.35').to(I,{n:1,duration:.9,ease:'power2.inOut'},'-=.3');
-},550)));
+},Math.max(550,1250-performance.now()))));
 // 3D logo starts exactly on the flat loader logo (centre, facing us, same size + spacing), then spins one turn into place
 const Q0=new THREE.Quaternion(),QS=new THREE.Quaternion(),AXS=V(1,-1,0).normalize(),FW=V(),P0=V(),P1=V();
 function intro(){const e=I.f;cam.updateMatrixWorld();P1.set(cube.position.x,L.y,L.z);const D=cam.position.distanceTo(P1),u=innerHeight/(2*D*Math.tan(cam.fov*Math.PI/360));
