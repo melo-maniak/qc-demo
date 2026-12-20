@@ -116,7 +116,7 @@ footer{max-width:1180px;margin:60px auto 0;padding:26px 0;border-top:1px solid #
 <div id="d3" class="ov side"><div class="kick">03 &mdash; Trusted by</div><h2>Institutions that get the answers first</h2>
 <div class="logos"><img src="qc/brand/nasa_jpl.png" alt="NASA JPL" title="NASA JPL"><img src="qc/brand/esa.png" alt="ESA" title="ESA"><img src="qc/brand/cnes.png" alt="CNES" title="CNES"><img src="qc/brand/onera.png" alt="ONERA" title="ONERA"><img src="qc/brand/msci.png" alt="MSCI" title="MSCI"><img src="qc/brand/citi.png" alt="Citi" title="Citi"><img src="qc/brand/bofa.png" alt="Bank of America" title="Bank of America"><img src="qc/brand/moodys.png" alt="Moody's" title="Moody's"><img src="qc/brand/bdf.png" alt="Banque de France" title="Banque de France"></div>
 <div class="cited">Data cited by the WSJ, CNBC, Bloomberg, Financial Times, Les Echos</div><a class="btn" href="#contact">Get a demo</a></div>
-<div id="fps"></div><div class="note">Demo &middot; illustrative figures</div><div id="load"><div><svg width="64" height="64" viewBox="0 0 100 100"><path fill-rule="evenodd" fill="#c0221c" d="M6 6h58v58H6z M16 16v38h38V16z"/><path fill-rule="evenodd" fill="#141518" d="M36 36h58v58H36z M46 46v38h38V46z"/></svg><i id="lb"></i></div></div><div id="fade"></div>
+<div id="fps"></div><div class="note">Demo &middot; illustrative figures</div><div id="load"><svg width="64" height="64" viewBox="0 0 100 100"><clipPath id="lc"><rect id="lr" y="94" width="100" height="100"/></clipPath><g fill-rule="evenodd"><path fill="#dde1e7" d="M6 6h58v58H6z M16 16v38h38V16z"/><path fill="#cdd2d9" d="M36 36h58v58H36z M46 46v38h38V46z"/></g><g clip-path="url(#lc)"><path fill-rule="evenodd" fill="#c0221c" d="M6 6h58v58H6z M16 16v38h38V16z"/><path fill-rule="evenodd" fill="#141518" d="M36 36h58v58H36z M46 46v38h38V46z"/></g></svg></div><div id="fade"></div>
 <div id="top"></div><div id="spacer"></div>
 <main id="site">
 <section id="solutions"><div class="tag">Solutions</div><h2>Who acts on our nowcasts</h2><p class="lead">Three levels of decision, one real-time view of the economy.</p><div class="tree"><div class="root">QuantCube nowcasts</div><div class="tier"><div class="tl1"><small>01 &middot; Policy</small><b>Set rates and rules</b></div><div class="tc"><div class="card"><b>Central banks</b><span>Inflation and activity week by week, not quarter by quarter.</span></div><div class="card"><b>Government entities</b><span>Bespoke projects: trade, agriculture, geopolitical risk.</span></div></div></div><div class="tier"><div class="tl1"><small>02 &middot; Portfolios</small><b>Move before the data is out</b></div><div class="tc"><div class="card"><b>Hedge funds</b><span>Trade growth and inflation surprises before official releases.</span></div><div class="card"><b>Asset managers</b><span>Tilt countries, sectors and commodities earlier.</span></div><div class="card"><b>Pension funds</b><span>Long-horizon macro regimes, risk-on / risk-off signals.</span></div><div class="card"><b>Banks &amp; insurers</b><span>Asset-level risk monitoring with the Asset Mapping database.</span></div></div></div><div class="tier"><div class="tl1"><small>03 &middot; Operations</small><b>Run the real economy</b></div><div class="tc"><div class="card"><b>Corporates</b><span>Bespoke projects: supply chains and assets mapped from space and news.</span></div><div class="card"><b>Commodity traders</b><span>Crop yields, water stress and shipping read from satellites.</span></div></div></div></div><a class="btn" href="#contact">Find your use case</a></section>
@@ -167,8 +167,8 @@ const sunL=new THREE.DirectionalLight(0xffffff,2.4);sunL.position.copy(SUN).mult
 const EK=innerWidth<1100||R.capabilities.maxTextureSize<8192?'4k':'8k', TL=new THREE.TextureLoader(), A=R.capabilities.getMaxAnisotropy();
 const tex=(f,srgb=true)=>new Promise(r=>TL.load('qc/tex/'+f,t=>{if(srgb)t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=A;r(t)},undefined,()=>r(null)));
 const img=f=>new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=f});
-let ND=0;const LB=document.getElementById('lb');
-const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.webp'),tex(EK+'_earth_nightmap.webp'),tex('4k_earth_clouds.webp',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.webp`))].map(x=>x.then(v=>(LB.style.transform='scaleX('+(++ND/18)+')',v))));
+let ND=0;const LR=document.getElementById('lr');
+const [dayT,nightT,cloudT,specT,logoI,esaI,cnesI,msciI,moodysI,bdfI,nasaI,citiI,oneraI,bofaI,...shots]=await Promise.all([tex(EK+'_earth_daymap.webp'),tex(EK+'_earth_nightmap.webp'),tex('4k_earth_clouds.webp',false),tex('earth_specular_2048.jpg',false),img('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(LOGO)),...['esa','cnes','msci','moodys','bdf','nasa_jpl','citi','onera','bofa'].map(k=>img(`qc/brand/${k}.png`)),...[1,2,3,4].map(i=>img(`qc/shots/s${i}.webp`))].map(x=>x.then(v=>(gsap.to(LR,{attr:{y:94-88*++ND/18},duration:.3,overwrite:true}),v))));
 
 // log-depth chunks for custom shaders
 const LDv=s=>'#include <common>\n#include <logdepthbuf_pars_vertex>\n'+s.replace(/}\s*$/,'\n#include <logdepthbuf_vertex>\n}');
@@ -238,7 +238,7 @@ const fR=frame(0xc0221c,.55),fB=frame(0x0d0d0f,.35);cube.add(fR,fB);
 const lensMask=add(new THREE.PlaneGeometry(2.12,2.12),new THREE.MeshBasicMaterial({colorWrite:false,depthWrite:false,side:THREE.DoubleSide,stencilWrite:true,stencilRef:1,stencilFunc:THREE.AlwaysStencilFunc,stencilZPass:THREE.ReplaceStencilOp}),0,0,0,0,0,0,fR);lensMask.renderOrder=-10;
 const glassM=new THREE.MeshBasicMaterial({color:0xf2f5fa,transparent:true,opacity:.95,depthWrite:false,side:THREE.DoubleSide}); // milky glass; transmission glass blanked the satellite view (tested)
 add(new THREE.PlaneGeometry(2.12,2.12),glassM,0,0,0,0,0,0,fR); // real frosted glass in the red window (3D, so the frames stay in front)
-const R0=[-5,3,-6],B0=[5,-3,4],R1=[-.45,.4,-.6],B1=[.45,-.4,.5],R2=[0,0,-1.6],B2=[0,0,1.2],I={v:forced!=null||reduce?1:0,o:forced!=null||reduce?1:0}; // intro sets them once loading ends
+const R0=[-5,3,-6],B0=[5,-3,4],R1=[-.45,.4,-.6],B1=[.45,-.4,.5],R2=[0,0,-1.6],B2=[0,0,1.2],I={v:1,o:forced!=null||reduce?1:0,f:forced!=null||reduce?1:0,w:forced!=null||reduce?1:0},RS=[-.807,.807,-.05],BS=[.807,-.807,.05]; // intro: o = 3D shown, f = fly from the loader logo (RS/BS = its flat spacing), w = wordmark wipe
 const mix3=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
 let mx=0,my=0,tx=.42,ty=.12;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
 
@@ -381,18 +381,22 @@ document.querySelectorAll('.wg img,.wg .wt,.logos img').forEach(im=>{const k=im.
 reveal('.wg');
 if(q.has('go'))setTimeout(()=>{$('spacer').style.height='0';R.domElement.style.display='none';document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));if(q.get('go')!=='news')ScrollTrigger.getAll().forEach(t=>t.pin&&t.kill(true));document.querySelectorAll('#site section').forEach(e=>{if(e.compareDocumentPosition($(q.get('go')))&4)e.style.display='none'});ScrollTrigger.refresh();if(q.has('sy'))setTimeout(()=>{scrollTo(0,+q.get('sy'));ScrollTrigger.update()},900);if(q.has('tlx'))setTimeout(()=>gsap.set('#tl',{x:-q.get('tlx')}),1500);if(q.has('pm'))setTimeout(()=>openP(document.querySelector('.person')),600)},400); // test: ?go=news&pop / ?go=company&pm
 const ld=$('load');if(forced!=null||reduce){ld.style.opacity=0;setTimeout(()=>ld.remove(),1300)}
-else requestAnimationFrame(()=>requestAnimationFrame(()=>{ // 2 frames: camera + cube placed by the ticker
- const lg=ld.querySelector('svg'),b=lg.getBoundingClientRect(),c=cube.getWorldPosition(V()),e=c.clone().add(V().setFromMatrixColumn(cam.matrixWorld,0).multiplyScalar(.49));c.project(cam);e.project(cam);
- const x=(c.x+1)/2*innerWidth,y=(1-c.y)/2*innerHeight,k=Math.abs(e.x-c.x)*innerWidth*1.15/(b.width*.88); // svg logo spans 88/100 of its box; 3D logo half-width .49
- gsap.to('#lb',{opacity:0,duration:.3});gsap.to(ld,{backgroundColor:'rgba(238,242,248,0)',duration:1.1,ease:'power2.in'});
- gsap.timeline({onComplete:()=>ld.remove()}).to(lg,{x:x-b.left-b.width/2,y:y-b.top-b.height/2,scale:k,duration:1.2,ease:'power3.inOut'})
-  .add(()=>{I.v=.9;gsap.to(I,{v:1,duration:.9,ease:'power2.out'})}).to(I,{o:1,duration:.4},'<').to(lg,{opacity:0,duration:.4},'<');
-}));
+else requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{ // 2 frames: camera + cube placed; .35 s lets the red fill finish
+  gsap.to(ld,{backgroundColor:'rgba(238,242,248,0)',duration:.5,ease:'power1.in'});
+  gsap.timeline({delay:.5,onComplete:()=>ld.remove()}).set(I,{o:1}).to(ld.querySelector('svg'),{opacity:0,duration:.2})
+   .to(I,{f:1,duration:1.5,ease:'power2.inOut'},'<').to(I,{w:1,duration:.7,ease:'power2.out'},'-=.35');
+},350)));
+// 3D logo starts exactly on the flat loader logo (centre, facing us, same size + spacing), then spins one turn into place
+const Q0=new THREE.Quaternion(),QS=new THREE.Quaternion(),AXS=V(1,-1,0).normalize(),FW=V(),P0=V(),P1=V();
+function intro(){const e=I.f;cam.updateMatrixWorld();P1.set(cube.position.x,L.y,L.z);const D=cam.position.distanceTo(P1),u=innerHeight/(2*D*Math.tan(cam.fov*Math.PI/360));
+ cam.getWorldDirection(FW);P0.copy(cam.position).addScaledVector(FW,D);cube.position.lerpVectors(P0,P1,e);
+ cube.scale.setScalar(THREE.MathUtils.lerp(56.3/(4.73*u),cube.scale.x,e)); // loader svg: 64px box, logo 88% of it; 3D logo 4.73 wide at flat spacing
+ Q0.copy(cube.quaternion);cube.quaternion.slerpQuaternions(cam.quaternion,Q0,e).multiply(QS.setFromAxisAngle(AXS,e*Math.PI*2))}
 gsap.ticker.add(()=>{const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;t+=reduce?dt*.3:dt;
  if(forced==null)p+=(P-p)*.1;
  const a0=ss(0,.05,p),fl=ss(.05,.12,p),tw=ss(.12,.17,p),w=1-a0,kk=forced!=null?1:.05;cube.position.x=-Math.max(innerWidth/innerHeight,1.6)*.54*w;
  tx+=((.42+mx*.6+Math.sin(t*.4)*.06)*w-tx)*kk;ty+=((.12+my*.35)*w-ty)*kk;cube.rotation.set(ty-fl*Math.PI/2,tx,0);
- fR.position.set(...mix3(mix3(R0,R1,I.v),R2,fl));fB.position.set(...mix3(mix3(B0,B1,I.v),B2,fl));const sk=ss(.012,.1,p),spin=sk*Math.PI*2,flip=Math.sin(sk*Math.PI)*.9; // logos spin a full turn on scroll, then lock aligned
+ fR.position.set(...mix3(mix3(RS,R1,I.f),R2,fl));fB.position.set(...mix3(mix3(BS,B1,I.f),B2,fl));const sk=ss(.012,.1,p),spin=sk*Math.PI*2,flip=Math.sin(sk*Math.PI)*.9; // logos spin a full turn on scroll, then lock aligned
  fR.rotation.set(flip,-2.4*(1-I.v)+flip,tw*.9+spin);fB.rotation.set(-flip,2.4*(1-I.v)-flip,-tw*.9-spin);
  rows.forEach((r,i)=>r.material.opacity=ss(.08+i*.002,.12+i*.002,p));labels.forEach(([m,r])=>m.material.opacity=rows[r].material.opacity);lineM.opacity=rows[0].material.opacity;
  rows.forEach(r=>r.rotation.y=r.userData.ph+r.userData.dir*(t*.04+p*1.6));
@@ -404,11 +408,11 @@ gsap.ticker.add(()=>{const now=performance.now(),dt=Math.min(.05,(now-last)/1000
  orb.forEach((o,i)=>{const a=o.ph+t*o.w;dmy.position.set(Math.cos(a)*o.r,0,Math.sin(a)*o.r).applyQuaternion(o.q);dmy.lookAt(O);dmy.updateMatrix();swarm.setMatrixAt(i,dmy.matrix)});swarm.instanceMatrix.needsUpdate=true;moveBoats(t);
 
  cube.scale.setScalar(.25+.15*ss(.1,.155,p));
- camAt(p);cube.updateMatrixWorld();const inside=p>.3||p>.12&&cam.position.y<lensMask.getWorldPosition(tmpV).y; // passed through the lens = portal off, logo gone
+ camAt(p);if(I.f<1)intro();cube.updateMatrixWorld();const inside=p>.3||p>.12&&cam.position.y<lensMask.getWorldPosition(tmpV).y; // passed through the lens = portal off, logo gone
  cube.visible=!inside;portalMats.forEach(m=>m.stencilWrite=!inside);globe.visible=halo.visible=p>.04;const so=1-ss(.69,.73,p);satMats.forEach(m=>{m.transparent=m.userData.t||so<1;m.opacity=m.userData.o*so});sat.visible=p>.45&&so>0;space.visible=p>.4;cardTube.visible=p>.04&&p<.47; // telescope only once we are out of the tube, gone once we face the Earth
  {const g=ss(.05,.14,p),fo=1-ss(.135,.155,p);glassM.opacity=(.55-.35*g)*fo;earthMat.uniforms.blur.value=6*(1-ss(.03,.42,p));clouds.material.opacity=.9*ss(.3,.44,p);fR.material.opacity=fB.material.opacity=fo*I.o} // milky, clears, then glass + frames fade before we pass = no pop // frosted at start, clears, then fades out before we pass it = no pop // frosted at start, clears with zoom but never fully sharp
  if(q.has('dbg')&&!window.dd){window.dd=1;console.log('cam',cam.position.toArray().map(v=>v.toFixed(2)),look.toArray().map(v=>v.toFixed(2)))}
- ov('a',(1-ss(.01,.04,p))*ss(.97,1,I.v));$('a').style.filter=`blur(${ss(.01,.04,p)*8}px) drop-shadow(0 3px 2px rgba(0,0,0,.22))`;ov('b',band(.18,.21,.41,.44,p));ov('c',band(.51,.53,.6,.63,p));ov('d1',band(.77,.79,.83,.85,p));ov('d2',band(.86,.88,.91,.93,p));ov('d3',ss(.94,.96,p)*(1-ss(.5,.9,scrollY/innerHeight-7.5)));
+ ov('a',(1-ss(.01,.04,p))*Math.min(1,I.w*4));{const m=I.w<1?`linear-gradient(90deg,#000 ${I.w*115-15}%,transparent ${I.w*115}%)`:'';$('a').style.maskImage=$('a').style.webkitMaskImage=m}$('a').style.filter=`blur(${ss(.01,.04,p)*8}px) drop-shadow(0 3px 2px rgba(0,0,0,.22))`;ov('b',band(.18,.21,.41,.44,p));ov('c',band(.51,.53,.6,.63,p));ov('d1',band(.77,.79,.83,.85,p));ov('d2',band(.86,.88,.91,.93,p));ov('d3',ss(.94,.96,p)*(1-ss(.5,.9,scrollY/innerHeight-7.5)));
  R.render(scene,cam);fr++;if(now-ft>500){$('fps').textContent=Math.round(fr*1000/(now-ft))+' fps';fr=0;ft=now}
 });
 </script></body></html>
