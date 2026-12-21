@@ -38,7 +38,7 @@ canvas{position:fixed;inset:0}
 .note{position:fixed;left:10px;bottom:8px;font-size:10px;opacity:.45}
 #c{top:auto;bottom:6%}
 #nav{position:fixed;left:24px;top:18px;z-index:4;display:flex;align-items:center;gap:22px;padding:10px 22px 10px 12px;border-radius:999px;background:rgba(255,255,255,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);box-shadow:0 6px 24px rgba(0,0,0,.08);font-size:13px;letter-spacing:.08em;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1),filter .8s ease}
-#nav.hide{opacity:0;transform:translateY(-14px);filter:blur(6px);pointer-events:none}
+#nav.hide{opacity:0;transform:translateY(-14px);filter:blur(6px);pointer-events:none}@media(pointer:coarse){#nav.hide{filter:none}}
 #nav .logo{width:28px;height:28px}#nav .logo svg{width:100%;height:100%}#nav a{color:#141518;text-decoration:none;font-weight:500}#nav a:hover{color:#c0221c}
 
 .grid div{background:rgba(255,255,255,.8);border:1px solid rgba(192,34,28,.16);border-radius:16px;padding:14px 16px;box-shadow:0 6px 18px rgba(11,27,58,.06)}
@@ -153,14 +153,18 @@ const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z), q=new URLSearchParams(location.
 history.scrollRestoration='manual';scrollTo(0,0); // refresh always starts at the top: the intro + 3D tunnel assume it
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 await Promise.all(['800 40px Unbounded','500 40px Unbounded','300 20px Inter','400 20px Inter','600 20px Inter'].map(f=>document.fonts.load(f).catch(()=>0)));
-const R=new THREE.WebGLRenderer({antialias:true,alpha:true,logarithmicDepthBuffer:true,stencil:true,powerPreference:'high-performance'});
-R.setClearColor(0,0);R.setPixelRatio(Math.min(devicePixelRatio,1.5));R.setSize(innerWidth,innerHeight);R.toneMapping=THREE.NeutralToneMapping;
+const PH=matchMedia('(pointer:coarse)').matches; // v41 phone: sharper, no address-bar refits
+const lv=document.createElement('i');lv.style.cssText='position:fixed;top:0;height:100lvh;width:0;pointer-events:none';document.body.append(lv);
+const vh=()=>PH?Math.max(innerHeight,lv.offsetHeight):innerHeight;let VH=vh(),W0=innerWidth;
+const R=new THREE.WebGLRenderer({antialias:!PH,alpha:true,logarithmicDepthBuffer:true,stencil:true,powerPreference:'high-performance'});
+R.setClearColor(0,0);R.setPixelRatio(Math.min(devicePixelRatio,PH?2:1.5));R.setSize(innerWidth,VH);R.toneMapping=THREE.NeutralToneMapping;
 document.body.prepend(R.domElement);
-const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.005,6000);
+const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(40,innerWidth/VH,.005,6000);
 scene.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;
-const wf=f=>{const a=innerWidth/innerHeight;return a<1.6?2*Math.atan(Math.tan(f*Math.PI/360)*1.6/a)*180/Math.PI:f}; // tall screens keep the width a 1.6 screen sees
-const fit=()=>{cam.aspect=innerWidth/innerHeight;cam.fov=wf(40);cam.updateProjectionMatrix()};fit();
-addEventListener('resize',()=>{fit();R.setSize(innerWidth,innerHeight)});
+const wf=f=>{const a=innerWidth/VH;return a<1.6?2*Math.atan(Math.tan(f*Math.PI/360)*1.6/a)*180/Math.PI:f}; // tall screens keep the width a 1.6 screen sees
+const fit=()=>{cam.aspect=innerWidth/VH;cam.fov=wf(40);cam.updateProjectionMatrix()};fit();
+addEventListener('resize',()=>{if(PH&&innerWidth===W0)return;W0=innerWidth;VH=vh();fit();R.setSize(innerWidth,VH)}); // phone: address bar only changes the height -> ignore
+if(PH)setTimeout(()=>{let n=0,t0=performance.now();const f=t=>{n++;if(t-t0<2000)return requestAnimationFrame(f);if(n*1000/(t-t0)<45)R.setPixelRatio(1.5);else{n=0;t0=t;requestAnimationFrame(f)}};requestAnimationFrame(f)},5000); // safety net: slow phone -> 1.5x
 const SUN=V(.55,.6,.6).normalize();
 const sunL=new THREE.DirectionalLight(0xffffff,2.4);sunL.position.copy(SUN).multiplyScalar(500);scene.add(sunL,new THREE.HemisphereLight(0xffffff,0xaab6c8,.8));
 
@@ -395,13 +399,13 @@ else requestAnimationFrame(()=>requestAnimationFrame(()=>setTimeout(()=>{ // 2 f
 },150))); // drawing already finished before the scene build
 // 3D logo starts exactly on the flat loader logo (centre, facing us, same size + spacing), then spins one turn into place
 const Q0=new THREE.Quaternion(),QS=new THREE.Quaternion(),AXS=V(1,-1,0).normalize(),FW=V(),P0=V(),P1=V(),RT=V();
-function intro(){const e=I.f;cam.updateMatrixWorld();P1.set(cube.position.x,L.y,L.z);const D=cam.position.distanceTo(P1),u=innerHeight/(2*D*Math.tan(cam.fov*Math.PI/360));
+function intro(){const e=I.f;cam.updateMatrixWorld();P1.set(cube.position.x,L.y,L.z);const D=cam.position.distanceTo(P1),u=VH/(2*D*Math.tan(cam.fov*Math.PI/360));
  cam.getWorldDirection(FW);P0.copy(cam.position).addScaledVector(FW,D).addScaledVector(RT.setFromMatrixColumn(cam.matrixWorld,0),-(innerWidth-document.documentElement.clientWidth)/(2*u));cube.position.lerpVectors(P0,P1,e);
  cube.scale.setScalar(THREE.MathUtils.lerp(56.3/(4.73*u),cube.scale.x,e)); // loader svg: 64px box, logo 88% of it; 3D logo 4.73 wide at flat spacing
  Q0.copy(cube.quaternion);cube.quaternion.slerpQuaternions(cam.quaternion,Q0,e).multiply(QS.setFromAxisAngle(AXS,e*Math.PI*2))}
 gsap.ticker.add(()=>{const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;t+=reduce?dt*.3:dt;
  if(forced==null)p+=(P-p)*.1;
- const a0=ss(0,.05,p),fl=ss(.05,.12,p),tw=ss(.12,.17,p),w=1-a0,kk=forced!=null?1:.05;cube.position.x=-Math.max(innerWidth/innerHeight,1.6)*.54*w;
+ const a0=ss(0,.05,p),fl=ss(.05,.12,p),tw=ss(.12,.17,p),w=1-a0,kk=forced!=null?1:.05;cube.position.x=-Math.max(innerWidth/VH,1.6)*.54*w;
  tx+=((.42+mx*.6+Math.sin(t*.4)*.06)*w-tx)*kk;ty+=((.12+my*.35)*w-ty)*kk;cube.rotation.set(ty-fl*Math.PI/2,tx,0);
  fR.position.set(...mix3(mix3(RS,R1,I.f),R2,fl));fB.position.set(...mix3(mix3(BS,B1,I.f),B2,fl));const sk=ss(.012,.1,p),spin=sk*Math.PI*2,flip=Math.sin(sk*Math.PI)*.9; // logos spin a full turn on scroll, then lock aligned
  fR.rotation.set(flip,-2.4*(1-I.v)+flip,tw*.9+spin);fB.rotation.set(-flip,2.4*(1-I.v)-flip,-tw*.9-spin);
